@@ -1,1 +1,3 @@
-Welcome to the CMviz wiki!
+# Welcome to the CMviz wiki!
+***
+
