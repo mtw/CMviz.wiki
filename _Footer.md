@@ -1,1 +1,1 @@
-Footer
+[[Return home | Home]]
