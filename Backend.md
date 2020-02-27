@@ -6,7 +6,7 @@ Since one of Django's main focuses is reusability, projects are built up by so c
 2. viz
 
 ### upload_file
-`upload_file` is used to upload the files and prepare them for visualisation. They get parsed to extract all relevant information and save them as a `.csv` file on the filesystem. As it stands now, the files get a unique identifier which are composed out of 16 random characters consisting of letters a-z and A-Z and digits. With this identifier the visualisation can be done again, as long as the files are stored in the filesystem.  
+[[upload file | Home ]] is used to upload the files and prepare them for visualisation. They get parsed to extract all relevant information and save them as a `.csv` file on the filesystem. As it stands now, the files get a unique identifier which are composed out of 16 random characters consisting of letters a-z and A-Z and digits. With this identifier the visualisation can be done again, as long as the files are stored in the filesystem.  
 
 ### viz
-`viz` is only used for visualisation purposes. 
+[[viz | Home]] is only used for visualisation purposes. 
