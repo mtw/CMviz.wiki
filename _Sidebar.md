@@ -1,3 +1,3 @@
 Hello World!
 
-[[Link to home | Home]]
+[[Home | Home]]
