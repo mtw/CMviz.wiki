@@ -5,6 +5,9 @@ Since one of Django's main focuses is reusability, projects are built up by so c
 1. upload_file
 2. viz
 
+The following requirements must be met:
+* The [ViennaRNA package](https://www.tbi.univie.ac.at/RNA/)
+
 ### upload_file
 [[upload file | upload_file ]] is used to upload the files and prepare them for visualisation. They get parsed to extract all relevant information and save them as a `.csv` file on the filesystem. As it stands now, the files get a unique identifier which are composed out of 16 random characters consisting of letters a-z and A-Z and digits. With this identifier the visualisation can be done again, as long as the files are stored in the filesystem.  
 
