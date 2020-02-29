@@ -1,1 +1,1 @@
-[Return to Start | Start]
+[[Return to Start | Start]]
