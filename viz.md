@@ -1,2 +1,2 @@
 The viz app is responsible for visualisation of the data. 
-After uploading and parsing of the files, the user gets automatically redirected to the visualisation page. The URL for the visualisation contains the unique identifier, so the page can be revisited as long as the data are saved on the filesystem. 
+After uploading and parsing of the files, the user gets automatically redirected to the visualisation page. The URL for the visualisation contains the same unique identifier as the uploaded files, so the page can be revisited as long as the data are saved on the filesystem. 
