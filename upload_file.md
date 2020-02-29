@@ -1,9 +1,9 @@
 The `upload_file` app handles everything from uploading the required files to parsing and saving the files on the filesystem. 
 The models of this app consist of a total of 4 functions:
 1. [`generate_random_string`](https://github.com/mtw/CMviz/wiki/upload_file#generate_random_string)
-2. `cmout_to_csv`
-3. `save_cmout`
-4. `save_lengths`
+2. [`cmout_to_csv`](https://github.com/mtw/CMviz/wiki/upload_file#cmout_to_csv)
+3. [`save_cmout`](https://github.com/mtw/CMviz/wiki/upload_file#save_cmout)
+4. [`save_lengths`](https://github.com/mtw/CMviz/wiki/upload_file#save_lengths)
 
 ## generate_random_string
 This functions generates a random string consisting of 16 characters by default. This characters are either small or big letters and digits. The length can be varied by passing an integer to the function. 
