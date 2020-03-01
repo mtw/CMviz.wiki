@@ -1,4 +1,4 @@
-**Welcome to the CMviz [[wiki|Home]].**
+**Welcome to the CMviz [[wiki|Home]]!**
 
 If you would like to use the tool, please consult the [[tutorial|Tutorial]].
 
