@@ -3,7 +3,3 @@ CMviz is an online tool for visualising covariance models in nucleotide sequence
 
 ## Implementation
 To reach a broad range of users, CMviz is implemented as a web application. As a framework the [Django webframework](https://www.djangoproject.com/) was used. Django is written in Python3 and is an easy-to-use web framework with a large community. The visualisation is done using [D3](https://d3js.org/).
-
-<hr>
-
-_If you are interested in what the tool can do and how you can use it, please, consult the [[tutorial|Tutorial]]. If you are interested in the code structure and explanation of the [[backend | Backend]] or [[frontend|Frontend]], you can consult the linked sections._
